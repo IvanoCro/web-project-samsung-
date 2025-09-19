@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root {
+    --main-text-color:#e5e5e5;
+    --nav-text-color:#1c1c1c;
+    --btn-border-color:#e5e5e5;
+    --main-bg-color:#fff;
+}
+body {
+    font-family: Inter, sans-serif;
+}
+img {
+    width: 100%;
+}
+.margin-bottom-m {
+    margin-bottom: 5rem;
+}
+.btn {
+    border: 1px solid #e5e5e5;
+    padding: .5rem 1rem;
+    background-color: transparent;
+    color: var(--main-text-color);
+    cursor: pointer;
+    border-radius: 1rem;
+}
+
+.padding-inline {
+    padding-inline: 10rem;
+}
+.l-title {
+    font-size: 8rem;
+}
+.m-title {
+    font-size: 3rem;
+}
+.s-title {
+    font-size: 2.5rem;
+}
+
+/*header*/
+.main-header {
+    position: sticky;
+    top: 0px;
+    background-color: var(--main-bg-color);
+    z-index: 1000;
+}
+.nav-list {
+    display: flex;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+}
+.list-item-container {
+    display: flex;
+}
+.nav-item {
+    margin: 1.3rem;
+}
+.nav-link {
+    text-decoration: none;
+    color: var(--nav-text-color);
+    font-size: 1.2rem;
+}
+.logo-container {
+    width: 160px;
+    background-image: url("img/logo.png");
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    object-fit: cover;
+}
+.cart-img-container {
+    object-fit: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cart-img{
+    max-width: 10%;
+}
+.cart-img:hover {
+    cursor: pointer;
+}
+
+/*header end*/
+
+
+/*hero section*/
+
+.hero-section {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    max-height: fit-content;
+}
+
+.hero-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-text-container {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-title {
+    color: var(--main-text-color);
+    text-shadow: 1px 5px 6px rgba(0,0,0,0.84);
+    font-family: Inter, sans-serif;
+}
+/*hero-section end*/
+
+
+/*latest model section*/
+.latest-model-section {
+    margin-top: 10rem;
+}
+.latest-model-container {
+    background-image: url(img/galaxy-s25-ultra-features-kv.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+
+    width: 100%;
+    height: 100vh;
+}
+.latest-model-container {
+    position: relative;
+}
+.latest-model-text-container .m-title {
+    color: var(--main-text-color);
+    margin-block: 1.5rem;
+}
+.latest-model-text-container {
+    max-width: fit-content;
+    margin-left: 4rem;
+    position: absolute;
+    bottom: 300px;
+    left: 300px;
+    text-shadow: 1px 5px 6px rgba(0,0,0,0.84);
+}
+
+/*latest-model-end*/
+
+
+/*z fold model section*/
+.z-fold-model-video {
+    max-width: 100%;
+}
+
+.z-fold-model-info-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.z-fold-model-info-container .title{
+    background: linear-gradient(90deg, #0f52ba, #4facfe, #00f2fe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-align: center;
+}
+.z-fold7-showcase-img {
+    border-radius: 1rem;
+
+}
+.z-fold7-wrapper {
+    height: 100vh;
+}
+.z-fold7-spec-text {
+    text-align: left;
+    margin: .5rem;
+}
+/*z fold model section end*/
+
+
+
+.hamburger-menu {
+    width: 100%;
+}
+.hamburger-menu .line {
+    width: 30px;
+    height: 1.5px;
+    background-color: #929292;
+    margin-bottom: .3rem;
+}
+
+@media(max-width:1196px) {
+    .padding-inline {
+        padding-inline: 1rem;
+    }
+}
+@media(max-width:980px) {
+    .l-title {
+    font-size: 6rem;
+    }
+    .m-title {
+        font-size: 2.5rem;
+    }
+    .s-title {
+        font-size: 2rem;
+    }
+    .z-fold7-wrapper {
+        height: 70vh;
+    }
+    .z-fold-model-video {
+        height: 80vh;
+        object-fit: cover;
+    }
+}
+@media(max-width:813px) {
+    .l-title {
+    font-size: 5rem;
+    }
+    .m-title {
+        font-size: 2rem;
+    }
+    .s-title {
+        font-size: 1rem;
+    }
+    .latest-model-text-container {
+        left: 0;
+    }
+}
